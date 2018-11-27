@@ -1,0 +1,9 @@
+We're watching movies and talking about em. Join us.
+
+** Movie List
+
+|                    | ldlework | db | gargantua | MoziM |
+| [[https://www.imdb.com/title/tt0808279/][Funny Games (2007)]] | x        | x  |           |       |
+| [[https://www.imdb.com/title/tt4062536/][Green Room (2015)]]  | x        | x  |           |       |
+
+
